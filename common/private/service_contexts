@@ -7,3 +7,6 @@ lineagetrust                              u:object_r:lineage_trust_service:s0
 profile                                   u:object_r:lineage_profile_service:s0
 
 adbroot_service                           u:object_r:adbroot_service:s0
+
+# Theme Engine
+theme_engine                                  u:object_r:theme_engine_service:s0
