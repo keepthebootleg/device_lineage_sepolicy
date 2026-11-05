@@ -55,3 +55,8 @@ persist.sysui.disable_mirroring_confirmation_dialog u:object_r:hdmi_config_prop:
 # USB
 ro.usb.uvc.disable_video_encode_flag   u:object_r:usb_uvc_config_prop:s0
 vendor.usb.uvc.payload_transfer_size   u:object_r:usb_uvc_config_prop:s0
+
+# Play Integrity staging props and the DroidGuard overrides built from them
+persist.sys.pif.                       u:object_r:pif_prop:s0
+ro.appcompat_override.                 u:object_r:pif_prop:s0
+sys.pif.overrides                      u:object_r:pif_prop:s0 exact

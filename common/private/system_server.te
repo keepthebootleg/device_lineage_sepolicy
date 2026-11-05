@@ -16,3 +16,6 @@ set_prop(system_server, xtra_control_prop)
 
 # Theme Engine
 add_service(system_server, theme_engine_service);
+
+# Stage the Play Integrity props that bionic serves to DroidGuard
+set_prop(system_server, pif_prop)
